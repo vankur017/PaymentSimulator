@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --color-ink-50: #eef3f8;
+  --color-ink-100: #d9e4ef;
+  --color-ink-600: #2a5b86;
+  --color-ink-700: #1d4a72;
+  --color-ink-800: #163a5a;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-stone-50 text-stone-900 antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink-600);
+    outline-offset: 2px;
+  }
+
+  input:focus-visible,
+  select:focus-visible {
+    outline: none;
+  }
+
+  code {
+    @apply rounded bg-stone-100 px-1 py-px;
+  }
+
+  pre code {
+    @apply bg-transparent p-0;
+  }
+}
